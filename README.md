@@ -1,4 +1,4 @@
-# Flutter Todo List App
+# Todo List App
 
 This project is for practicing UI design and using Cubit from `flutter_bloc` for state management.
 
