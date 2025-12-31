@@ -1,16 +1,9 @@
-# todo_list
+# Flutter Todo List App
 
-A new Flutter project.
+This project is for practicing UI design and using Cubit from `flutter_bloc` for state management.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Add todo items with a title
+- Simple state management using Cubit
+- Basic Flutter UI
